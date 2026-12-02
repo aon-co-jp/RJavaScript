@@ -1,4 +1,4 @@
-# 開発方針＆開発環境ルール(RS-JavaScript)
+# 開発方針＆開発環境ルール(RJavaScript)
 
 作業ドライブは`F:\runo`。この節は[`open-raid-z`](https://github.com/aon-co-jp/open-raid-z)の
 `CLAUDE.md`を正本とし、各プロジェクトへコピーして同期する方針に準じる。
@@ -7,7 +7,7 @@
 
 JavaScript(ECMAScript仕様)自体のトークナイザ・パーサー・実行エンジンを、
 既存のJavaScript実装コードを一切流用せず一から開発するプロジェクト。
-`RFrontEnd`傘下の`RS-TypeScript`(旧`RTypeScript`、型注釈削除トランス
+`RFrontEnd`傘下の`RTypeScript`(旧`RS-TypeScript`、型注釈削除トランス
 パイラのみ)とは別の並行構想(ユーザー指示、2026-09-13:
 「RTypeScriptとは別、JavaScript自体を新規開発」)。
 
@@ -16,8 +16,8 @@ JavaScript(ECMAScript仕様)自体のトークナイザ・パーサー・実行�
 `aruaru.pro`(コンコナラ型スキルマーケットプレイス+求人サイト統合の
 新規プロジェクト、Rust + RPoem + RReact軸)のフロント基盤整備の一環で
 発生した、`RFrontEnd`傘下プロジェクトのネーミング統一
-(`RJSON`→`RS-JSON`、`RTypeScript`→`RS-TypeScript`、`RBootstrap`→
-`RS-BootStrap`、`RS-JavaScript`新設)に合わせて着手。
+(`RJSON`→`RS-JSON`、`RTypeScript`→`RS-TypeScript`(2026-12-02に`RTypeScript`へ再統一)、`RBootstrap`→
+`RBootStrap`、`RJavaScript`新設)に合わせて着手。
 
 ## 次にすべきこと
 
@@ -29,7 +29,7 @@ JavaScript(ECMAScript仕様)自体のトークナイザ・パーサー・実行�
 
 ## 関連プロジェクト
 
-- [RS-TypeScript](https://github.com/aon-co-jp/RS-TypeScript) — 型注釈削除トランスパイラ(TS風構文→JS)。本プロジェクトとは役割分担
+- [RTypeScript](https://github.com/aon-co-jp/RTypeScript) — 型注釈削除トランスパイラ(TS風構文→JS)。本プロジェクトとは役割分担
 - [RReact](https://github.com/aon-co-jp/RReact) — コンポーネントモデル(関数コンポーネント+hooks)
 - [RFrontEnd](https://github.com/aon-co-jp/RFrontEnd) — 親リポジトリ
 - [open-raid-z](https://github.com/aon-co-jp/open-raid-z) — 開発ルールの正本
