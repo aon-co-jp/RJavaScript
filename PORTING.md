@@ -35,3 +35,17 @@ Verify that mounting twice after disposal leaves only one listener. Flag browser
 破棄と再配置を繰り返した後もリスナーが1つだけ残ることを確認し、ブラウザー専用依存を明記します。
 
 [Reaxt](https://github.com/aon-co-jp/Reaxt/blob/main/HYBRID.md) · [Rnpm](https://github.com/aon-co-jp/Rnpm)
+
+## Open choice / 未決の選択肢
+
+A JS adapter preserves browser features but tracks upstream changes. A Rust port offers control at a higher initial cost.
+
+JS アダプターはブラウザー機能を維持できますが上流変更への追従が必要です。Rust 移植は制御しやすい分、初期費用が高くなります。
+
+**Trial proposal / 試行案**
+
+Isolate DOM calls first. Consider porting stable logic after comparing event parity and upgrade effort.
+
+DOM 操作を先に分離し、イベントの一致と更新工数を比較して安定した処理の移植を検討します。
+
+Record the baseline, identical input, observed difference and reversal condition. / 基準構成、共通入力、実測差、元に戻す条件を記録します。

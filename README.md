@@ -165,3 +165,15 @@ Inventory DOM calls, event listeners and timers in a candidate chart package bef
 チャート候補の DOM 呼び出し、イベントリスナー、タイマーを洗い出してから Rust 移植と小さな JS アダプターを比較します。
 
 [Reaxt](https://github.com/aon-co-jp/Reaxt/blob/main/HYBRID.md) · [Rnpm](https://github.com/aon-co-jp/Rnpm)
+
+## Open choice / 未決の選択肢
+
+A JS adapter preserves browser features but tracks upstream changes. A Rust port offers control at a higher initial cost.
+
+JS アダプターはブラウザー機能を維持できますが上流変更への追従が必要です。Rust 移植は制御しやすい分、初期費用が高くなります。
+
+**Trial proposal / 試行案**
+
+Isolate DOM calls first. Consider porting stable logic after comparing event parity and upgrade effort.
+
+DOM 操作を先に分離し、イベントの一致と更新工数を比較して安定した処理の移植を検討します。
