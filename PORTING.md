@@ -23,3 +23,15 @@ Compare a short script with and without a trailing semicolon. Capture parser dia
 短いスクリプトの末尾にセミコロンがある場合とない場合を比較し、構文解析の診断と実行結果を分けて記録します。
 
 Record the revision, environment, expected and actual results. / 対象コミット、環境、期待値、実測値を記録します。
+
+## RJavaScript — proposed migration trial / 移行試験案
+
+Inventory DOM calls, event listeners and timers in a candidate chart package before considering a Rust port or a narrow JS adapter.
+
+Verify that mounting twice after disposal leaves only one listener. Flag browser-only dependencies.
+
+チャート候補の DOM 呼び出し、イベントリスナー、タイマーを洗い出してから Rust 移植と小さな JS アダプターを比較します。
+
+破棄と再配置を繰り返した後もリスナーが1つだけ残ることを確認し、ブラウザー専用依存を明記します。
+
+[Reaxt](https://github.com/aon-co-jp/Reaxt/blob/main/HYBRID.md) · [Rnpm](https://github.com/aon-co-jp/Rnpm)

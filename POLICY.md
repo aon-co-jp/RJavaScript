@@ -21,3 +21,13 @@ Dynamic, request-dependent pages run on the native server with Hyper + Tokio. St
 Keep JavaScript syntax support independent of browser APIs.
 
 JavaScript の構文対応とブラウザー API 対応を区別します。
+
+## RJavaScript — design review / 設計審査
+
+Verify that mounting twice after disposal leaves only one listener. Flag browser-only dependencies.
+
+破棄と再配置を繰り返した後もリスナーが1つだけ残ることを確認し、ブラウザー専用依存を明記します。
+
+Use one versionless Cosmo graph with trusted operations or generated ConnectRPC. No REST. Before subgraph or Protobuf deployment, run `wgc subgraph check` in CI. Deprecate fields and verify zero usage before removal.
+
+通信には Cosmo の単一グラフと許可済み操作または生成した ConnectRPC を使い、REST と版別経路は設けません。サブグラフや Protobuf の配備前に CI で `wgc subgraph check` を実行します。項目は非推奨化し、利用ゼロを確認してから削除します。
