@@ -31,3 +31,11 @@ Verify that mounting twice after disposal leaves only one listener. Flag browser
 Use one versionless Cosmo graph with trusted operations or generated ConnectRPC. No REST. Before subgraph or Protobuf deployment, run `wgc subgraph check` in CI. Deprecate fields and verify zero usage before removal.
 
 通信には Cosmo の単一グラフと許可済み操作または生成した ConnectRPC を使い、REST と版別経路は設けません。サブグラフや Protobuf の配備前に CI で `wgc subgraph check` を実行します。項目は非推奨化し、利用ゼロを確認してから削除します。
+
+## Open choice / 未決の選択肢
+
+A JS adapter preserves browser features but tracks upstream changes. A Rust port offers control at a higher initial cost.
+
+JS アダプターはブラウザー機能を維持できますが上流変更への追従が必要です。Rust 移植は制御しやすい分、初期費用が高くなります。
+
+Keep the current default until the trial in PORTING.md records benefits, costs and a rollback path. / PORTING.md の試行で利点、費用、戻し方を記録するまでは現行の既定値を維持します。
