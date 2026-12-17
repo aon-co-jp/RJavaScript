@@ -169,3 +169,11 @@ Verify that mounting twice after disposal leaves only one listener. Flag browser
 破棄と再配置を繰り返した後もリスナーが1つだけ残ることを確認し、ブラウザー専用依存を明記します。
 
 Check [PORTING.md](PORTING.md) and [POLICY.md](POLICY.md). Keep proposals separate from measured results. / 設計案と実測結果を区別します。 [AGENTS.md](AGENTS.md)
+
+## Open choice / 未決の選択肢
+
+Compare a single approach with a hybrid and selective reuse. Explain the added maintenance cost for solo and team projects. Keep the following trial provisional. / 単独採用、併用、長所だけを取り入れる案を比較し、個人・チーム別に保守負担を示します。以下は未決の試行案です。
+
+Isolate DOM calls first. Consider porting stable logic after comparing event parity and upgrade effort.
+
+DOM 操作を先に分離し、イベントの一致と更新工数を比較して安定した処理の移植を検討します。
