@@ -155,3 +155,11 @@ Compare a short script with and without a trailing semicolon. Capture parser dia
 短いスクリプトの末尾にセミコロンがある場合とない場合を比較し、構文解析の診断と実行結果を分けて記録します。
 
 [PORTING.md](PORTING.md) · [POLICY.md](POLICY.md) · [AGENTS.md](AGENTS.md)
+
+## Design proposal / 設計案
+
+Inventory DOM calls, event listeners and timers in a candidate chart package before considering a Rust port or a narrow JS adapter.
+
+チャート候補の DOM 呼び出し、イベントリスナー、タイマーを洗い出してから Rust 移植と小さな JS アダプターを比較します。
+
+[Reaxt](https://github.com/aon-co-jp/Reaxt/blob/main/HYBRID.md) · [Rnpm](https://github.com/aon-co-jp/Rnpm)
